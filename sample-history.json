@@ -1,0 +1,211 @@
+{
+  "_note": "SAMPLE DATA \u2014 real public x402 ecosystem counters captured on 2026-12-13 and 2026-12-14, included so `--summary` works out of the box. Copy this file to ecosystem-growth-history.json to explore, or just run the tracker to start your own series (your runs replace same-day entries and append new days).",
+  "snapshots": [
+    {
+      "ts": "2026-12-13T15:07:10.730086+00:00",
+      "date": "2026-12-13",
+      "chains": {
+        "base": {
+          "tx": 181462867,
+          "volume_usd": 50359551.33,
+          "buyers": 714875,
+          "sellers": 296096,
+          "window": "all-time (cumulative)",
+          "source": "x402scan tRPC public.stats.overall (timeframe=0)",
+          "windows": {
+            "1d": {
+              "tx": 194910,
+              "volume_usd": 11091.79
+            },
+            "7d": {
+              "tx": 1655129,
+              "volume_usd": 431263.3
+            },
+            "30d": {
+              "tx": 8487245,
+              "volume_usd": 1863213.76
+            }
+          },
+          "alt_volume_usd": 40390556,
+          "alt_volume_source": "DefiLlama x402 chainBreakdown"
+        },
+        "solana": {
+          "tx": 66307633,
+          "volume_usd": 9145848.68,
+          "buyers": 231671,
+          "sellers": 33953,
+          "window": "all-time (cumulative)",
+          "source": "x402scan tRPC public.stats.overall (timeframe=0)",
+          "windows": {
+            "1d": {
+              "tx": 2850,
+              "volume_usd": 1521.11
+            },
+            "7d": {
+              "tx": 31313,
+              "volume_usd": 45349.79
+            },
+            "30d": {
+              "tx": 490914,
+              "volume_usd": 227871.28
+            }
+          },
+          "alt_volume_usd": 10628829,
+          "alt_volume_source": "DefiLlama x402 chainBreakdown"
+        },
+        "xrpl": {
+          "tx": 17528863,
+          "volume_usd": 171973.15,
+          "buyers": null,
+          "sellers": 235,
+          "window": "all-time (cumulative)",
+          "source": "XRPL AI Hub (xrpl-ai.org, t54 Labs) homepage counters",
+          "windows": {
+            "7d": {
+              "tx": null,
+              "volume_usd": 22559.0
+            },
+            "30d": {
+              "tx": null,
+              "volume_usd": 91307.46
+            }
+          }
+        },
+        "cardano": {
+          "tx": null,
+          "volume_usd": null,
+          "buyers": null,
+          "sellers": null,
+          "window": "all-time (cumulative)",
+          "source": "none",
+          "note": "No public aggregate x402 payment source for Cardano as of 2026-12 (not covered by x402scan, DefiLlama x402, or agenteconomy). Recorded null \u2014 do not estimate."
+        },
+        "polygon": {
+          "tx": null,
+          "volume_usd": 1823.59,
+          "buyers": null,
+          "sellers": null,
+          "window": "all-time (cumulative)",
+          "source": "agenteconomy.to data.json (tx) + DefiLlama x402 (volume)",
+          "windows": {
+            "1d": {
+              "tx": null,
+              "volume_usd": 4.88
+            },
+            "7d": {
+              "tx": null,
+              "volume_usd": 12.53
+            },
+            "30d": {
+              "tx": null,
+              "volume_usd": 41.23
+            }
+          }
+        }
+      }
+    },
+    {
+      "ts": "2026-12-14T14:45:27.364588+00:00",
+      "date": "2026-12-14",
+      "chains": {
+        "base": {
+          "tx": 181623669,
+          "volume_usd": 50369969.69,
+          "buyers": 715906,
+          "sellers": 296169,
+          "window": "all-time (cumulative)",
+          "source": "x402scan tRPC public.stats.overall (timeframe=0)",
+          "windows": {
+            "1d": {
+              "tx": 205485,
+              "volume_usd": 14712.87
+            },
+            "7d": {
+              "tx": 1588607,
+              "volume_usd": 410473.41
+            },
+            "30d": {
+              "tx": 8461091,
+              "volume_usd": 1850608.48
+            }
+          },
+          "alt_volume_usd": 40402504,
+          "alt_volume_source": "DefiLlama x402 chainBreakdown"
+        },
+        "solana": {
+          "tx": 66315674,
+          "volume_usd": 9148067.6,
+          "buyers": 231685,
+          "sellers": 33958,
+          "window": "all-time (cumulative)",
+          "source": "x402scan tRPC public.stats.overall (timeframe=0)",
+          "windows": {
+            "1d": {
+              "tx": 11704,
+              "volume_usd": 19755.09
+            },
+            "7d": {
+              "tx": 37189,
+              "volume_usd": 54639.74
+            },
+            "30d": {
+              "tx": 482963,
+              "volume_usd": 247126.42
+            }
+          },
+          "alt_volume_usd": 10632181,
+          "alt_volume_source": "DefiLlama x402 chainBreakdown"
+        },
+        "xrpl": {
+          "tx": 17608323,
+          "volume_usd": 176546.08,
+          "buyers": null,
+          "sellers": 236,
+          "window": "all-time (cumulative)",
+          "source": "XRPL AI Hub (xrpl-ai.org, t54 Labs) homepage counters",
+          "windows": {
+            "7d": {
+              "tx": null,
+              "volume_usd": 24401.85
+            },
+            "30d": {
+              "tx": null,
+              "volume_usd": 93000.21
+            }
+          }
+        },
+        "cardano": {
+          "tx": null,
+          "volume_usd": null,
+          "buyers": null,
+          "sellers": null,
+          "window": "all-time (cumulative)",
+          "source": "none",
+          "note": "No public aggregate x402 payment source for Cardano as of 2026-12 (not covered by x402scan, DefiLlama x402, or agenteconomy). Recorded null \u2014 do not estimate."
+        },
+        "polygon": {
+          "tx": null,
+          "volume_usd": 1828.64,
+          "buyers": null,
+          "sellers": null,
+          "window": "all-time (cumulative)",
+          "source": "agenteconomy.to data.json (tx) + DefiLlama x402 (volume)",
+          "windows": {
+            "1d": {
+              "tx": null,
+              "volume_usd": 5.05
+            },
+            "7d": {
+              "tx": null,
+              "volume_usd": 17.52
+            },
+            "30d": {
+              "tx": null,
+              "volume_usd": 46.19
+            }
+          }
+        }
+      }
+    }
+  ]
+}
